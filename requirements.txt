@@ -1,0 +1,16 @@
+# B站营销号记录器 依赖清单
+# 安装：pip install -r requirements.txt
+#
+# 本项目刻意只用最少的第三方库，绝大多数功能走 Python 标准库：
+#   - 爬虫：urllib.request + http.cookiejar（无需 requests）
+#   - Web： http.server + ThreadingHTTPServer（无需 fastapi/uvicorn/jinja2）
+#   - 模板：手写 HTML/CSS（无需 jinja2）
+#   - DB：  sqlite3（无需 SQLAlchemy）
+#   - 相似度：difflib + re（无需 jieba/sklearn）
+#
+# 唯一需要的第三方库是 lxml —— 用于解析 B站搜索页的 SSR HTML。
+# 如果你的环境装 lxml 太慢，也可以把 lxml 换成 html.parser：
+#   pip install beautifulsoup4  # 备用
+# 然后改 crawler.py 里：from lxml import html as lxml_html → from bs4 import BeautifulSoup
+
+lxml>=5.0.0,<6.0.0
