@@ -1,6 +1,6 @@
 # B站营销号记录器 (bili-marketer-tracker)
 
-> 自动识别 B站"标题党 / 矩阵号 / 营销号"的本地工具，附 Web 界面、关系图谱、数据导出与撤回机制。
+> 自动识别 B站"标题党 / 矩阵号 / 营销号"的本地工具，附 Web 界面、关系图谱、数据导出与撤回机制。由MINIMAX编写。
 
 [![Python](https://img.shields.io/badge/python-3.8%2B-blue)](https://www.python.org/) [![stdlib only](https://img.shields.io/badge/stdlib%20only-brightgreen)]() [![no FastAPI](https://img.shields.io/badge/no-FastAPI%2FFlask-orange)]()
 
@@ -527,12 +527,12 @@ bili_marketer_tracker/
 ---
 
 ## License
-
+MIT License © 2026 洋葱炸鱼饼
 MIT — 随意使用，但请遵守 B站用户协议，不要用于商业爬虫或骚扰创作者。
 
 ---
 
 ## 致谢
 
-- B站 WBI 签名算法研究：[SocialSisterYi/bilibili-API-collect](https://github.com/SocialSisterYi/bilibili-API-collect)
+- MINIMAX 
 - 标题相似度参考：[difflib](https://docs.python.org/3/library/difflib.html) + 自实现 CJK 分词
